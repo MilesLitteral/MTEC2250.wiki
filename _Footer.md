@@ -4,7 +4,7 @@ The demographic for Digital Drops is long ranging, speaking to it's focus on ada
 
 #WHAT IS IT FOR
 DIGITAL DROPS (DD) are a physical storage system to form a private, interwoven web of intranets
-based on permission to be connected and disconnected. DDs can be used for scavanger hunts, information storage, sharing, and  maintenance of data. access control is optional and have user accounts registered.
+based on permission to be connected and disconnected or a single wireless data storage device used for revision control amongst a group of people. DDs can be used for scavanger hunts, information storage, sharing, and  maintenance of data. access control is optional and have user accounts registered. 
 
 #WHEN WILL IT BE USED
 Indoors, outdoors, at play or in the field the DD can be used in as much as the user desires to permeate their data, control their data, or keep a record. Trading data wirelessly, tracking down remote area information, and scavenging for entertainment. The primary intention of the DD is wireless information management and revision control.
