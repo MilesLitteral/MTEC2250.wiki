@@ -1,4 +1,5 @@
-# Welcome to the MTEC2250 wiki!
-![ARD](https://www.arduino.cc/new_home/assets/illu-arduino-UNO.png)
+# Welcome to the Digital Drops wiki!
+![ARD](https://www.arduino.cc/en/uploads/Tutorial/Yun_Fritzing.png)
 
 [First](http://www.google.com)
+[Contact](mandaloe2@gmail.com)
