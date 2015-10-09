@@ -1,6 +1,6 @@
 
 #WHO IS IT FOR 
-The demographic for Digital Drops is long ranging, speaking to it's focus on adaptability. At minimum the age of a child (roughly 10) should suffice but the device shall remain agnostic of the users environment.
+The demographic for Digital Drops is long ranging, speaking to it's focus on adaptability. At minimum the age of a child (roughly 10) should suffice but the device shall remain agnostic of the users environment. DDs are for seasoned developers as much as non-developers, and students who desire to learn or utilize the uses of revision control and wireless data management.
 
 #WHAT IS IT FOR
 DIGITAL DROPS (DD) are a physical storage system to form a private, interwoven web of intranets
