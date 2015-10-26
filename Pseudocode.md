@@ -1,7 +1,8 @@
 # LINUX PORTION - ATHEROS 9331
   
-  HttpClient DClient;
-  DSetting(blog);
+  --HttpClient DClient;
+
+  --DSetting(blog);
   DClient.get(default.html)
   
   if(blog):
