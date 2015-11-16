@@ -7,18 +7,21 @@
 ## 1. Introduction
 ***
 
-    a)Unboxing
+**Unboxing**
+
      b)Assembly
-## 2)Useage
+
+## 2. Useage
 ***
 
-a)First startup
-**
+**First startup**
+
      b)Adding users
      c)Writing notes
 
-## 3)Maintenance 
+## 3. Maintenance 
 ***
-     a)Parts
+
+**Parts**
      b)Battery/Power
      c)Memory
