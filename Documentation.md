@@ -9,19 +9,22 @@
 
 **Unboxing**
 
-     b)Assembly
+**Assembly**
 
 ## 2. Useage
 ***
 
 **First startup**
 
-     b)Adding users
-     c)Writing notes
+**Adding users**
+
+**Writing notes**
 
 ## 3. Maintenance 
 ***
 
 **Parts**
-     b)Battery/Power
-     c)Memory
+
+**Battery/Power**
+
+**Memory**
