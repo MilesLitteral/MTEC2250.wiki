@@ -2,6 +2,5 @@
 
 ###Table of Contents
 
-***A 
-
+***
 
