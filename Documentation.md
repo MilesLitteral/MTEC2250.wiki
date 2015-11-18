@@ -23,13 +23,13 @@ The DD has three ports for data interaction and one for memory. DD takes MicroSD
 **First startup**
 Connect to the DD through one of the following methods:
 
->Physical Connection
+>**Physical Connection**
 From your computer, connect to the device with a USB-A or Micro USB(whichever is on hand). From there use the DD Software (included in package) to install the suite. After installation is complete open the DD Studio, under _New_ choose the _Add User_ option and insert credentials. After input is complete be sure to disconnect and reconnect the device and then follow the DD firmware prompts to login to the device. Note: Test wireless and wired logging in.
 
->WiFi
+>**WiFi**
 From either a Computer or mobile device (phone or tablet) connect to the DD through your WiFi and start the DD Studio or the DD App (if using mobile) and connect the two devices. From there click _New_  and choose the _Add User_ option then insert credentials. After input is complete login to the device. Note: Test wireless and wired logging in.
 
->Bluetooth
+>**Bluetooth**
 From a mobile device use the DD App to login to the device. Set up an account with the  __Add User__ button.  Fill out user prompts and then log in to the device .NOTE: Your mobile device will be paired as the "administrator" with this DD, remember this when setting up mobile for the first time. 
 
 **Adding users**
