@@ -11,16 +11,16 @@
 ## 1. Introduction
 ***
 
-**Unboxing**
+**Unboxing**)
 Every Digital Drop (DD) kit comes with two parts (outside of paper material) in every package: A main unit and A 5gb MicroSD Card. It is entirely possible for the end user to expand the memory. 
 
-**Assembly**
+**Assembly**)
 The DD has three ports for data interaction and one for memory. DD takes MicroSD cards as non-volatile memory and detects the cards on insertion. As for interaction there is one LAN Port, one Micro USB ,and one USB-A port.
 
 ## 2. Useage
 ***
 
-**First startup**
+**First startup**)
 Connect to the DD through one of the following methods:
 
 >**Physical Connection** -
@@ -32,10 +32,10 @@ From either a Computer or mobile device (phone or tablet) connect to the DD thro
 >**Bluetooth** -
 From a mobile device use the DD App to login to the device. Set up an account with the  __Add User__ button.  Fill out user prompts and then log in to the device .NOTE: Your mobile device will be paired as the "administrator" with this DD, remember this when setting up mobile for the first time. 
 
-**Adding users**
+**Adding users**)
 After setting up your Administrator, the first user, new users can be added with the same method as used for setting up the first user. New users will be identified with a triangle next to their name while admins will be identified with a shield.
 
-**Writing notes**
+**Writing notes**)
 When leaving notes, use one of your preferred methods of logging into the device. From there you should have an option __Journal__ under this tab click "New Note" and a prompt for subject and body will be brought to attention. Written notes can be saved with the _Save Note_ button and will be output to the Arduino.
 
 **Pull Region Data**
