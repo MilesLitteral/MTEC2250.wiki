@@ -38,14 +38,14 @@ Connect to the DD through one of the following methods:
 ## 3. Maintenance 
 ***
 
-**Parts**)
+**Parts** -
 
 The core of the DD is an Arduino Yun. It's second piece is a Touchscreen shield. Damage to either parts will compromise the system and repair of both parts is outside the scope of this manual. For more information on Arduino consult: https://www.arduino.cc/
 
-**Battery/Power**)
+**Battery/Power** -
 
 DD supports the use of backup battery sources. In kit is a 10000MaH backup battery that holds charge for atleast 6 - 8 hours if unmolested. The DD requires at least 5 volts 1 amps of power for startup. Amps above 2.1A is not suggested for operation. 
 
-**Memory**)
+**Memory** -
 
 DD comes with 64 MB of DDR2 RAM and 16 MB of memory. This is augmented with 2 gb of MicroSD memory for storage and can be expanded by unseating the SD Card and replacing it. The DD requires an SD card to function correctly of at least 1GB for the firmware. CAUTION: Do not remove SD cards during operation to avoid data corruption.
