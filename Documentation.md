@@ -38,7 +38,7 @@ After setting up your Administrator, the first user, new users can be added with
 **Writing notes**)
 When leaving notes, use one of your preferred methods of logging into the device. From there you should have an option __Journal__ under this tab click "New Note" and a prompt for subject and body will be brought to attention. Written notes can be saved with the _Save Note_ button and will be output to the Arduino.
 
-**Pull Region Data**
+**Pull Region Data**)
 From preferred login method of choice login to the device. There should be a prompt to _Get Location_. Selecting so will output a map with current coordinates (Latitude, Longitude)
 
 ## 3. Maintenance 
