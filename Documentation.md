@@ -54,4 +54,4 @@ DD supports the use of backup battery sources. In kit is a 10000MaH backup batte
 
 **Memory**
 
-DD comes with 64 MB of DDR2 RAM and 16 MB of memory. This is augmented with 2 gb of MicroSD memory for storage and can be expanded.
+DD comes with 64 MB of DDR2 RAM and 16 MB of memory. This is augmented with 2 gb of MicroSD memory for storage and can be expanded by unseating the SD Card and replacing it. The DD requires an SD card to function correctly of at least 1GB for the firmware. CAUTION: Do not remove SD cards during operation to avoid data corruption.
