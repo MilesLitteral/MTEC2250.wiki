@@ -50,6 +50,9 @@ DD supports the use of backup battery sources. In kit is a ALLPOWERS™ 10000MaH
 DD comes with 64 MB of DDR2 RAM and 16 MB of memory. This is augmented with 2 gb of MicroSD[3] memory for storage and can be expanded by unseating the SD Card and replacing it. The DD requires an SD card to function correctly of at least 1GB for the firmware. CAUTION: Do not remove SD cards during operation to avoid data corruption.
 
 **References**
- # 1 http://arduino.cc/
- ## 2 http://www.allpowers.net/
- ### 3 https://www.sdcard.org/
+
+1 http://arduino.cc/
+ 
+2 http://www.allpowers.net/
+ 
+3 https://www.sdcard.org/
