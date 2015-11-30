@@ -41,7 +41,7 @@ Connect to the DD through one of the following methods:
 ***
 
 **Parts** -
-The core of the DD is based on an Arduino Yun[1]. It's second piece is a Touchscreen shield. Damage to either parts will compromise the system and repair of both parts is outside the scope of this manual.
+The core of the DD is based on an Arduino Yun[1]. It's second piece is a Touchscreen. Damage to either parts will compromise the system and repair of both parts is outside the scope of this manual.
 
 **Battery/Power** -
 DD supports the use of backup battery sources. In kit is a ALLPOWERS™ 10000MaH backup battery[2] that holds charge for atleast 6 - 8 hours if unmolested. The DD requires at least 5 volts 1 amps of power for startup. Amps above 2.1A is not suggested for operation. 
