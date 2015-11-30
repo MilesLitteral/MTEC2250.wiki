@@ -23,8 +23,8 @@
     }
 
 ## HARDWARE PORTION - ATMEGA32U4
-   Bridge.Begin()
-   DD.Begin()
+    Bridge.Begin()
+    DD.Begin()
 
 
 
