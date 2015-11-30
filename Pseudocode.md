@@ -1,10 +1,9 @@
 # LINUX PORTION - ATHEROS 9331
   
-  --
-    HttpClient DClient;
-    DSetting CurrentSetting;
-    boolean start = false;
-  --
+  --HttpClient DClient;
+  --DSetting CurrentSetting;
+  --boolean start = false;
+ 
 
     CurrentSetting = GUIInput.getUserSetting();
     
