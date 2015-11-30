@@ -2,7 +2,6 @@
   
     HttpClient DClient;
     DSetting CurrentSetting;
-    boolean start = false;
     CurrentSetting = GUIInput.getUserSetting();
     
     if(CurrentSetting = CurrentSetting.BLOG)
