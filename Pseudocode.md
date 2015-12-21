@@ -6,6 +6,7 @@ This Code is for the screen
      #include <SPI.h>
      #include <TFT.h>
      #include <Choreo.h>
+
      #define cs 10
      #define dc 9
      #define rst 8
