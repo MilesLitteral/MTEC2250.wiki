@@ -3,6 +3,7 @@
 This Code is for the screen
      #include <SPI.h>
      #include <TFT.h>
+     #include <Choreo.h>
      #define cs 10
      #define dc 9
      #define rst 8
@@ -20,7 +21,7 @@ This Code is for the screen
        }
    void loop()    {
        // put your main code here, to run repeatedly:
-       String sensorVal = String(analogRead(A0));
+       String sensorVal = String(getWeatherByAddressResults);
        sensorVal.toCharArray(sensorPrintout, 4);
        TFTscreen.stroke(255,255,255);
        TFTscreen.text(sensorPrintout, 0, 20);
