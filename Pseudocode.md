@@ -1,6 +1,8 @@
 # LINUX PORTION - ATHEROS 9331
 
 This Code is for the screen
+
+
      #include <SPI.h>
      #include <TFT.h>
      #include <Choreo.h>
@@ -19,7 +21,8 @@ This Code is for the screen
        TFTscreen.text("Sensor Value : ",0,0);
        TFTscreen.setTextSize(5);
        }
-   void loop()    {
+
+     void loop() {
        // put your main code here, to run repeatedly:
        String sensorVal = String(getWeatherByAddressResults);
        sensorVal.toCharArray(sensorPrintout, 4);
