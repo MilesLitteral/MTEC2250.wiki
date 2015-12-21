@@ -18,18 +18,18 @@ This Code is for the screen
        TFTscreen.setTextSize(2);
        TFTscreen.text("Sensor Value : ",0,0);
        TFTscreen.setTextSize(5);
-   }
+       }
 
    void loop() {
-       // put your main code here, to run repeatedly:
-       String sensorVal = String(analogRead(A0));
-       sensorVal.toCharArray(sensorPrintout, 4);
-       TFTscreen.stroke(255,255,255);
-       TFTscreen.text(sensorPrintout, 0, 20);
-       delay(250);
-       TFTscreen.stroke(0,0,0);
-       TFTscreen.text(sensorPrintout, 0, 20);
-     } 
+           // put your main code here, to run repeatedly:
+           String sensorVal = String(analogRead(A0));
+           sensorVal.toCharArray(sensorPrintout, 4);
+           TFTscreen.stroke(255,255,255);
+           TFTscreen.text(sensorPrintout, 0, 20);
+           delay(250);
+           TFTscreen.stroke(0,0,0);
+           TFTscreen.text(sensorPrintout, 0, 20);
+         } 
 
 This code is for setting the system's mode itself
   
