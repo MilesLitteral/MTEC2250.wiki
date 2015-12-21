@@ -29,8 +29,8 @@ This Code is for the screen
        TFTscreen.text("Sensor Value : ",0,0);
        TFTscreen.setTextSize(5);
 
-//Temboo Connectivity to get weather.
-TembooSession session = new TembooSession(username, appName, key);
+    //Temboo Connectivity to get weather.
+    TembooSession session = new TembooSession(username, appName, key);
 
     GetWeatherByAddress getWeatherByAddressChoreo = new GetWeatherByAddress(session);
 
