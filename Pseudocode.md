@@ -5,7 +5,12 @@ This Code is for the screen
 
      #include <SPI.h>
      #include <TFT.h>
-     #include <Choreo.h>
+     #include <Bridge.h>
+     #include <Temboo.h>
+
+     #define TEMBOO_ACCOUNT "ACCOUNT_NAME"  // your Temboo account name 
+     #define TEMBOO_APP_KEY_NAME "APP_NAME"  // your Temboo app 
+     #define TEMBOO_APP_KEY  "APP_KEY"  //Temboo Key
 
      #define cs 10
      #define dc 9
@@ -13,6 +18,7 @@ This Code is for the screen
 
      TFT TFTscreen = TFT(cs,dc,rst);
      char sensorPrintout[4];
+
 
      void setup() {
        // put your setup code here, to run once:
@@ -22,6 +28,17 @@ This Code is for the screen
        TFTscreen.setTextSize(2);
        TFTscreen.text("Sensor Value : ",0,0);
        TFTscreen.setTextSize(5);
+
+//Temboo Connectivity to get weather.
+TembooSession session = new TembooSession(username, appName, key);
+
+    GetWeatherByAddress getWeatherByAddressChoreo = new GetWeatherByAddress(session);
+
+    // Get an InputSet object for the choreo
+    GetWeatherByAddressInputSet getWeatherByAddressInputs = getWeatherByAddressChoreo.newInputSet();
+
+    // Execute Choreo
+    GetWeatherByAddressResultSet getWeatherByAddressResults =         getWeatherByAddressChoreo.execute(getWeatherByAddressInputs);
        }
 
      void loop() {
@@ -58,15 +75,7 @@ This code is for setting the system's mode itself
       DClient.get(Http for filesystem on SD);
     }
 
-Temboo Connectivity to get weather.
 
-    GetWeatherByAddress getWeatherByAddressChoreo = new GetWeatherByAddress(session);
-
-    // Get an InputSet object for the choreo
-    GetWeatherByAddressInputSet getWeatherByAddressInputs = getWeatherByAddressChoreo.newInputSet();
-
-    // Execute Choreo
-    GetWeatherByAddressResultSet getWeatherByAddressResults =     getWeatherByAddressChoreo.execute(getWeatherByAddressInputs);
 
 
 ## HARDWARE PORTION - ATMEGA32U4
