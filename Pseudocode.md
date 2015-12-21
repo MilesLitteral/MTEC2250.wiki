@@ -1,7 +1,6 @@
 # LINUX PORTION - ATHEROS 9331
 
 This Code is for the screen
-
      #include <SPI.h>
      #include <TFT.h>
      #define cs 10
@@ -19,8 +18,7 @@ This Code is for the screen
        TFTscreen.text("Sensor Value : ",0,0);
        TFTscreen.setTextSize(5);
        }
-
-   void loop() {
+   void loop()    {
            // put your main code here, to run repeatedly:
            String sensorVal = String(analogRead(A0));
            sensorVal.toCharArray(sensorPrintout, 4);
@@ -29,7 +27,7 @@ This Code is for the screen
            delay(250);
            TFTscreen.stroke(0,0,0);
            TFTscreen.text(sensorPrintout, 0, 20);
-         } 
+       } 
 
 This code is for setting the system's mode itself
   
@@ -53,6 +51,16 @@ This code is for setting the system's mode itself
     {
       DClient.get(Http for filesystem on SD);
     }
+
+Temboo Connectivity to get weather.
+GetWeatherByAddress getWeatherByAddressChoreo = new GetWeatherByAddress(session);
+
+// Get an InputSet object for the choreo
+GetWeatherByAddressInputSet getWeatherByAddressInputs = getWeatherByAddressChoreo.newInputSet();
+
+// Execute Choreo
+GetWeatherByAddressResultSet getWeatherByAddressResults = getWeatherByAddressChoreo.execute(getWeatherByAddressInputs);
+
 
 ## HARDWARE PORTION - ATMEGA32U4
     Bridge.Begin()
