@@ -10,6 +10,7 @@ This Code is for the screen
      #define cs 10
      #define dc 9
      #define rst 8
+
      TFT TFTscreen = TFT(cs,dc,rst);
      char sensorPrintout[4];
 
