@@ -53,13 +53,14 @@ This code is for setting the system's mode itself
     }
 
 Temboo Connectivity to get weather.
-GetWeatherByAddress getWeatherByAddressChoreo = new GetWeatherByAddress(session);
 
-// Get an InputSet object for the choreo
-GetWeatherByAddressInputSet getWeatherByAddressInputs = getWeatherByAddressChoreo.newInputSet();
+    GetWeatherByAddress getWeatherByAddressChoreo = new GetWeatherByAddress(session);
 
-// Execute Choreo
-GetWeatherByAddressResultSet getWeatherByAddressResults = getWeatherByAddressChoreo.execute(getWeatherByAddressInputs);
+    // Get an InputSet object for the choreo
+    GetWeatherByAddressInputSet getWeatherByAddressInputs = getWeatherByAddressChoreo.newInputSet();
+
+    // Execute Choreo
+    GetWeatherByAddressResultSet getWeatherByAddressResults =     getWeatherByAddressChoreo.execute(getWeatherByAddressInputs);
 
 
 ## HARDWARE PORTION - ATMEGA32U4
